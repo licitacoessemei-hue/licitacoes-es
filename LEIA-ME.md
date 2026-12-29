@@ -11,7 +11,23 @@ Mostra no celular as licitações **abertas no Espírito Santo** que combinam co
 
 **Como funciona:** de hora em hora (7h às 19h, segunda a sexta; uma vez por dia no fim de semana) um robô no GitHub consulta o PNCP, separa o que interessa e atualiza uma página que você abre no celular como se fosse um app. Não precisa de servidor, não tem custo e não precisa de senha do PNCP.
 
-Na tela você tem: abas *Relevantes / Todas / Salvas*, filtro por ramo, "Encerra em 7 dias", "Só novas", busca, ordenação, botão para abrir o edital no PNCP e no sistema de origem, e botão para enviar a licitação por WhatsApp.
+Na tela você tem: a aba **Painel** (tela inicial, veja abaixo), abas *Relevantes / Todas / Busca / Salvas / Fontes*, filtro por ramo, "Encerra em 7 dias", "Só novas", busca, ordenação, botão para abrir o edital no PNCP e no sistema de origem, e botão para enviar a licitação por WhatsApp.
+
+
+---
+
+## Painel (tela inicial)
+
+Ao abrir o app você cai no **Painel**: um resumo em gráficos e áreas de tudo que está aberto no ES.
+
+- **Número grande e barra de cores:** total de licitações abertas, dividido em relevantes (seus ramos), possíveis (só um indício) e outros assuntos. Toque na legenda para abrir a lista.
+- **Quatro quadros:** encerram em 7 dias, novas (vistas nas últimas 36 h), valor estimado somado e quantas vêm de outros portais.
+- **Relevantes que encerram primeiro:** as 5 do seu nicho com o prazo mais perto, com link direto.
+- **Gráficos:** por ramo, quando encerram (colunas: vermelho até 2 dias, laranja até 7, verde depois), por município, por portal (com aviso quando um portal não foi lido), por modalidade, por esfera e por faixa de valor.
+- **Tudo é clicável:** toque em uma barra, coluna ou quadro e o app abre a lista já filtrada. Um botão "✕" no topo da lista remove o filtro. Tocar em outra aba também limpa o filtro.
+- **"Os números abaixo mostram":** alterna entre *Tudo* e *Só o meu nicho*.
+
+O painel é calculado no próprio celular com os dados da última atualização; não precisa mudar nada no coletor nem no `config.json`. Para atualizar só o visual, troque apenas o arquivo `modelo.html` no GitHub e rode *Actions > Atualizar licitações > Run workflow*.
 
 ---
 

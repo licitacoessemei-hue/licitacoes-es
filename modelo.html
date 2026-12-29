@@ -20,8 +20,8 @@ h1{font-size:20px;margin:0}
 .sub.velho{color:var(--tx);font-weight:700}
 .aviso{margin:10px 12px 0;padding:10px 12px;border:2px dashed var(--cz);border-radius:8px;background:#fff;font-weight:700;color:var(--tx)}
 input[type=search],select{width:100%;min-height:44px;margin-top:10px;padding:10px 12px;border:1.5px solid var(--bd);border-radius:8px;font:16px system-ui;color:var(--tx);background:#fff}
-.tabs{position:sticky;top:0;z-index:5;display:flex;background:#fff;border-bottom:2px solid var(--bd);padding-top:env(safe-area-inset-top)}
-.tabs button{flex:1 1 0;min-width:0;min-height:54px;padding:4px 2px;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;background:#fff;color:var(--gr);font:600 13px/1.25 system-ui;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tabs{position:sticky;top:0;z-index:5;display:flex;overflow-x:auto;background:#fff;border-bottom:2px solid var(--bd);padding-top:env(safe-area-inset-top)}
+.tabs button{flex:1 0 auto;min-width:60px;min-height:54px;padding:4px 6px;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;background:#fff;color:var(--gr);font:600 13px/1.25 system-ui;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .tabs button small{font:700 13px system-ui;color:var(--gr)}
 .tabs button[aria-selected=true]{color:var(--tx);border-bottom-color:var(--cz)}
 .tabs button[aria-selected=true] small{color:var(--tx)}
@@ -91,6 +91,60 @@ body.com-barra{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 .folha{background:#fff;width:100%;max-height:94vh;overflow:auto;border-radius:14px 14px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom))}
 .folha h2{margin:0 0 6px;font-size:18px}
 #env-txt{width:100%;min-height:210px;margin-top:8px;padding:10px;border:1.5px solid var(--bd);border-radius:8px;font:14px/1.4 system-ui;color:var(--tx);resize:vertical}
+
+/* ---------- Painel (página inicial) ---------- */
+#painel{padding-bottom:6px}
+.pn{background:#fff;border:1px solid var(--bd);border-radius:10px;margin:10px 12px;padding:12px}
+.pn h2{font-size:16px;margin:0 0 2px}
+.pn .sub2{color:var(--gr);font-size:13px;margin:0 0 6px}
+.hero .t{font-size:14px;color:var(--cz);font-weight:600}
+.hero .num{font-size:56px;line-height:1.05;font-weight:800;letter-spacing:-1px;margin:2px 0 4px}
+.seg{display:flex;gap:2px;height:14px;margin:6px 0 8px}
+.seg i{display:block;min-width:3px}
+.seg i:first-child{border-radius:4px 0 0 4px}.seg i:last-child{border-radius:0 4px 4px 0}.seg i:only-child{border-radius:4px}
+.leg{display:flex;flex-wrap:wrap;gap:0 6px}
+.lg{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 8px;border:0;border-radius:8px;background:none;font:600 13px system-ui;color:var(--tx);text-align:left}
+.lg:hover,.lg:focus-visible{background:#f4f5f7}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;flex:0 0 auto}
+.escopo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 12px 0}
+.escopo span{font-size:13px;color:var(--cz);font-weight:600}
+@media (max-width:600px){.escopo span{flex-basis:100%}}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 12px}
+.tile{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:12px;text-align:left;font:inherit;color:var(--tx);display:block;width:100%}
+button.tile:hover,button.tile:focus-visible{background:#f4f5f7}
+.tile .t{font-size:13px;color:var(--cz)}
+.tile .v{font-size:28px;font-weight:800;line-height:1.15;margin-top:2px}
+.tile .d{font-size:12px;color:var(--gr);margin-top:2px}
+.bars{display:flex;flex-direction:column}
+.bar{display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:baseline;width:100%;min-height:44px;padding:8px 4px;border:0;border-top:1px solid #eef0f2;background:none;font:inherit;text-align:left;color:var(--tx)}
+.bars>.bar:first-child{border-top:0}
+button.bar:hover,button.bar:focus-visible{background:#f4f5f7}
+.bn{font-size:14px;overflow-wrap:anywhere}
+.bv{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.trilho{grid-column:1/-1;display:block;height:10px;background:#eceef1;border-radius:0 4px 4px 0}
+.trilho i{display:block;height:100%;background:#257de0;border-radius:0 4px 4px 0}
+.trilho i.cinza{background:#b6bcc4}
+.bs{grid-column:1/-1;font-size:12px;color:var(--gr)}
+.cols{display:flex;align-items:flex-end;gap:4px;height:196px}
+.col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;padding:0 0 2px;border:0;border-radius:6px;background:none;font:inherit;color:var(--tx)}
+button.col:hover,button.col:focus-visible{background:#f4f5f7}
+.col .cv{font:700 13px system-ui;margin-bottom:3px}
+.col i{display:block;width:100%;max-width:34px;border-radius:4px 4px 0 0}
+.col .cn{font-size:11.5px;color:var(--cz);margin-top:5px;text-align:center;line-height:1.15;min-height:28px}
+.dest{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 8px;margin:0 0 6px;border:1px solid var(--bd);border-left:5px solid var(--gr);border-radius:8px;color:var(--tx);text-decoration:none;background:#fff}
+a.dest:hover,a.dest:focus-visible{background:#f4f5f7}
+.dest.u1{border-left-color:var(--bad)}.dest.u2{border-left-color:var(--warn)}.dest.u3{border-left-color:var(--ok)}
+.dest b{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.dest small{display:block;color:var(--gr);font-size:12px;margin-top:1px}
+.dest .dp{font-size:13px;font-weight:700;text-align:right;white-space:nowrap}
+.dest .dp small{font-weight:400}
+.pn .btn{margin-top:6px}
+@media (min-width:900px){
+  #painel{max-width:1100px;margin:0 auto}
+  .pgrade{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+  .pgrade .larga{grid-column:1/-1}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+}
 </style>
 </head>
 <body>
@@ -101,6 +155,7 @@ body.com-barra{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 </header>
 <div id="aviso-exemplo"></div>
 <div class="tabs" role="tablist" id="abas"></div>
+<section id="painel" hidden></section>
 <section id="painel-busca" hidden>
   <input type="search" id="busca2" placeholder="Palavra-chave (ex.: elevador)" enterkeyhint="search" autocomplete="off">
   <div class="modo" id="modo-busca"></div>
@@ -143,7 +198,7 @@ const DADOS = __DADOS_JSON__;
 const itens = DADOS.itens || [];
 const POR_PAGINA = 25;
 const ESFERA = {F:"Federal", E:"Estadual", M:"Municipal", D:"Distrital", S:"Sistema S"};
-const est = {aba:"rel", q:"", qb:"", modoq:"todas", mun:"", ramos:new Set(), prazo7:false, novas:false, extras:false, soNicho:false, ordem:"prazo", n:POR_PAGINA};
+const est = {aba:"painel", dash:null, pscope:"tudo", q:"", qb:"", modoq:"todas", mun:"", ramos:new Set(), prazo7:false, novas:false, extras:false, soNicho:false, ordem:"prazo", n:POR_PAGINA};
 
 /* armazenamento local (pode não existir em alguns navegadores) */
 function lerLS(k, pad){ try{ const v=localStorage.getItem(k); return v?JSON.parse(v):pad; }catch(e){ return pad; } }
@@ -160,7 +215,7 @@ function h(tag, attrs){
   for(const k in (attrs||{})){ const v=attrs[k];
     if(k==="class") e.className=v;
     else if(k==="text") e.textContent=v;
-    else if(k.slice(0,2)==="on") e.addEventListener(k.slice(2), v);
+    else if(k.slice(0,2)==="on"){ if(typeof v==="function") e.addEventListener(k.slice(2), v); }
     else if(v!==false && v!=null) e.setAttribute(k, v); }
   const add = c => {
     if(c==null||c===false) return;
@@ -362,6 +417,7 @@ function filtrar(){
   if(est.prazo7) L = L.filter(i=>{ const p=prazo(i); return p.dias>=0 && p.dias<=7; });
   if(est.novas) L = L.filter(ehNova);
   if(est.extras) L = L.filter(i=>i.fonte);
+  if(est.dash && est.aba!=="sal") L = L.filter(est.dash.fn);                  /* filtro vindo de um gráfico do Painel */
   const fim = i => i._f ? i._f.getTime() : 9e15;
   const o = est.ordem;
   L = L.slice().sort((a,b)=>{
@@ -391,7 +447,7 @@ function textoDe(it){
 function mensagemSel(){
   const L = Array.from(sel.values()).sort((a,b)=>(a._f?+a._f:9e15)-(b._f?+b._f:9e15));
   const ramos = ((est.aba==="rel"||est.aba==="todas") && est.ramos.size) ? Array.from(est.ramos) : [];
-  const topo = "*Licitações abertas no "+(DADOS.uf||"ES")+"*"+(ramos.length?"\nRamo: "+ramos.join(", "):"")
+  const topo = "*Licitações abertas no "+(DADOS.uf||"ES")+"*"+(ramos.length?"\nRamo: "+ramos.join(", "):"")+(est.dash?"\nFiltro: "+est.dash.rotulo:"")
     +"\n"+L.length+(L.length===1?" licitação":" licitações")+" (consulta de "+fmtData(new Date()).slice(0,10)+")";
   return [topo].concat(L.map((it,i)=>(i+1)+") "+textoDe(it))).join("\n\n");
 }
@@ -416,7 +472,7 @@ function abrirEnvio(){
   $("envio").hidden = false; atualizarEnvio();
 }
 function desenharSelecao(){
-  const mostrar = modoSel && est.aba!=="fon";
+  const mostrar = modoSel && est.aba!=="fon" && est.aba!=="painel";
   $("barra-sel").hidden = !mostrar; document.body.classList.toggle("com-barra", mostrar);
   if(!mostrar) return;
   const n = sel.size, N = Lcorrente.length;
@@ -537,9 +593,9 @@ function cartao(it){
 const $ = id => document.getElementById(id);
 function desenharAbas(){
   const rel = itens.filter(i=>i.ramos && i.ramos.length).length;
-  const def = [["rel","Relevantes",rel],["todas","Todas",itens.length],["busca","Busca",itens.length],["sal","Salvas",Object.keys(salvas).length],["fon","Fontes",FONTES.length]];
+  const def = [["painel","Painel","📊"],["rel","Relevantes",rel],["todas","Todas",itens.length],["busca","Busca",itens.length],["sal","Salvas",Object.keys(salvas).length],["fon","Fontes",FONTES.length]];
   const box = $("abas"); box.replaceChildren();
-  def.forEach(([k,t,n])=>box.append(h("button",{role:"tab","aria-selected":String(est.aba===k),onclick:()=>{est.aba=k;est.n=POR_PAGINA;desenhar();window.scrollTo(0,0);}},
+  def.forEach(([k,t,n])=>box.append(h("button",{role:"tab","aria-selected":String(est.aba===k),onclick:()=>{est.aba=k;est.dash=null;est.n=POR_PAGINA;desenhar();window.scrollTo(0,0);}},
     h("span",{text:t}), h("small",{text:String(n)}))));
 }
 function statusFonte(f){
@@ -571,9 +627,10 @@ function desenharFontes(){
 }
 function desenharChips(){
   const box = $("chips"); box.replaceChildren();
-  if(est.aba==="fon"){ box.hidden=true; return; }
+  if(est.aba==="fon" || est.aba==="painel"){ box.hidden=true; return; }
   box.hidden=false;
   const mk=(t,on,fn)=>h("button",{class:"chip","aria-pressed":String(on),text:t,onclick:fn});
+  if(est.dash && est.aba!=="sal") box.append(mk("✕ "+est.dash.rotulo,true,()=>{ est.dash=null; est.n=POR_PAGINA; desenhar(); }));
   box.append(mk(modoSel?"☑ Selecionando para enviar":"☐ Selecionar para enviar",modoSel,()=>{ modoSel=!modoSel; if(!modoSel) sel.clear(); desenhar(); }));
   if(est.aba==="sal") return;
   box.append(mk("Encerra em 7 dias",est.prazo7,()=>{est.prazo7=!est.prazo7;est.n=POR_PAGINA;desenhar();}));
@@ -607,9 +664,10 @@ function desenharPainelBusca(){
 }
 function desenhar(){
   desenharAbas(); desenharChips();
-  const fon = est.aba==="fon", bus = est.aba==="busca";
-  $("busca").hidden = fon || bus; $("barra").hidden = fon; $("painel-busca").hidden = !bus;
+  const fon = est.aba==="fon", bus = est.aba==="busca", pai = est.aba==="painel";
+  $("busca").hidden = fon || bus || pai; $("barra").hidden = fon || pai; $("painel-busca").hidden = !bus; $("painel").hidden = !pai;
   if(bus) desenharPainelBusca();
+  if(pai){ $("lista").replaceChildren(); $("mais").hidden = true; desenharPainel(); desenharSelecao(); return; }
   if(fon){ $("lista").replaceChildren(); desenharFontes(); $("mais").hidden = true; desenharSelecao(); return; }
   const L = filtrar(); Lcorrente = L;
   const filtrando = bus && (palavrasDe(est.qb).length || est.mun);
@@ -627,6 +685,157 @@ function desenhar(){
   desenharSelecao();
   $("mais").hidden = L.length <= est.n;
   $("mais").textContent = "Mostrar mais ("+Math.max(L.length-est.n,0)+" restantes)";
+}
+
+/* ---------- Painel (página inicial): números e gráficos do que está aberto ---------- */
+const COR = {az:"#257de0", azc:"#84b9f3", cz:"#b6bcc4", bad:"#c62828", warn:"#e08e0b", ok:"#2e7d32"};
+const ehRel = i => !!(i.ramos && i.ramos.length);
+const ehPoss = i => !ehRel(i) && !!(i.possivel && i.possivel.length);
+const valOk = i => (i.valor>1 && i.valor<1e10) ? i.valor : 0;                         /* acima de R$ 10 bi é erro de digitação do órgão */
+function moedaCurta(v){
+  try{ return new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL",notation:"compact",maximumFractionDigits:1}).format(v); }
+  catch(e){ return moeda(Math.round(v)); }
+}
+function haQuanto(s){
+  const d = dt(s); if(!d) return "";
+  const m = Math.round((Date.now()-d)/6e4);
+  if(m<2) return "agora há pouco";
+  if(m<90) return "há "+m+" min";
+  const hh = Math.round(m/60); if(hh<48) return "há "+hh+" h";
+  return "há "+Math.round(hh/24)+" dias";
+}
+function irPara(aba, rotulo, fn, extra){                                              /* toque em uma barra: abre a lista já filtrada */
+  est.aba = aba; est.dash = fn ? {rotulo:rotulo, fn:fn} : null;
+  est.ramos = new Set(); est.prazo7=false; est.novas=false; est.extras=false; est.soNicho=false;
+  est.q=""; est.qb=""; est.mun=""; $("busca").value=""; $("busca2").value="";
+  Object.assign(est, extra||{});
+  est.n = POR_PAGINA; desenhar(); window.scrollTo(0,0);
+}
+function agrupar(L, chave, max, outros){                                              /* conta por categoria; o resto vira "Outros" */
+  const m = new Map(); L.forEach(i=>{ const k=chave(i); m.set(k,(m.get(k)||0)+1); });
+  const arr = Array.from(m, x=>({nome:x[0], n:x[1]})).sort((a,b)=>b.n-a.n || a.nome.localeCompare(b.nome,"pt-BR"));
+  const top = arr.slice(0,max), resto = arr.slice(max);
+  const linhas = top.map(x=>({nome:x.nome, n:x.n, rot:x.nome, fn:i=>chave(i)===x.nome}));
+  if(resto.length){ const set = new Set(top.map(x=>x.nome));
+    linhas.push({nome:outros+" ("+resto.length+")", n:resto.reduce((s,x)=>s+x.n,0), rot:outros, cinza:true, fn:i=>!set.has(chave(i))}); }
+  return linhas;
+}
+function barras(linhas, prefixo, extra){                                              /* barras horizontais ordenadas, uma cor só */
+  const max = Math.max(1, ...linhas.map(l=>l.n));
+  return h("div",{class:"bars"}, linhas.map(l=>{
+    const clic = l.n>0 && (l.ir || l.fn);
+    const dica = l.nome+": "+l.n+(l.nota?" · "+l.nota:"");
+    return h(clic?"button":"div",{class:"bar",title:dica,type:clic?"button":false,
+      onclick: clic ? (l.ir || (()=>irPara("todas",(prefixo?prefixo+": ":"")+l.rot,l.fn,extra))) : false},
+      h("span",{class:"bn",text:l.nome}), h("span",{class:"bv",text:String(l.n)}),
+      h("span",{class:"trilho"}, h("i",{class:l.cinza?"cinza":"",style:"width:"+(l.n? Math.max(2,l.n/max*100):0)+"%"})),
+      l.nota && h("span",{class:"bs",text:l.nota}));
+  }));
+}
+function colunas(linhas, extra){                                                      /* colunas para prazos: a cor segue a urgência */
+  const max = Math.max(1, ...linhas.map(l=>l.n));
+  return h("div",{class:"cols"}, linhas.map(l=>h(l.n>0?"button":"div",{class:"col",title:l.nome+": "+l.n,type:l.n>0?"button":false,
+      onclick: l.n>0 ? (()=>irPara("todas",l.rot,l.fn,extra)) : false},
+    h("span",{class:"cv",text:String(l.n)}),
+    h("i",{style:"height:"+(l.n?Math.max(3,Math.round(l.n/max*128)):2)+"px;background:"+(l.n?l.cor:"#dde0e4")}),
+    h("span",{class:"cn",text:l.nome}))));
+}
+function tile(titulo, valor, nota, fn){
+  const c = [h("div",{class:"t",text:titulo}), h("div",{class:"v",text:valor}), nota && h("div",{class:"d",text:nota})];
+  return fn ? h("button",{class:"tile",type:"button",onclick:fn},c) : h("div",{class:"tile"},c);
+}
+function painelCard(titulo, sub, corpo, larga){
+  return h("section",{class:"pn"+(larga?" larga":"")}, h("h2",{text:titulo}), sub && h("p",{class:"sub2",text:sub}), corpo);
+}
+function linhaDestaque(it){
+  const p = prazo(it), url = it.url || (/^https?:\/\//i.test(it.link||"") ? it.link : "");
+  return h(url?"a":"div",{class:"dest "+p.cls, href:url||false, target:url?"_blank":false, rel:url?"noopener":false},
+    h("span",null, h("b",{text:(it.objeto||"(sem descrição)").slice(0,120)}), h("small",{text:[it.orgao||it.unidade, munDe(it)].filter(Boolean).join(" · ")})),
+    h("span",{class:"dp"}, p.txt.replace(/\s*\(.*\)$/,""), it._f && h("small",{text:fmtData(it._f)})));
+}
+function faixaDePrazo(i){
+  const d = prazo(i).dias;
+  return d===1e9 ? "sem" : d<0 ? "enc" : d<=0 ? "h24" : d<=2 ? "d2" : d<=7 ? "d7" : d<=15 ? "d15" : d<=30 ? "d30" : "d31";
+}
+const FAIXAS_PRAZO = [["h24","Menos de 24 horas",COR.bad,"< 24 h"],["d2","1 a 2 dias",COR.bad,"1–2 d"],["d7","3 a 7 dias",COR.warn,"3–7 d"],["d15","8 a 15 dias",COR.ok,"8–15 d"],["d30","16 a 30 dias",COR.ok,"16–30 d"],["d31","Mais de 30 dias",COR.ok,"> 30 d"],["sem","Sem prazo informado",COR.cz,"Sem prazo"],["enc","Já encerrada",COR.cz,"Encerr."]];
+function faixaDeValor(i){ const v=valOk(i); return !v ? 0 : v<=5e4 ? 1 : v<=2e5 ? 2 : v<=1e6 ? 3 : 4; }
+const NOMES_VALOR = ["Valor não informado","Até R$ 50 mil","R$ 50 a 200 mil","R$ 200 mil a R$ 1 milhão","Acima de R$ 1 milhão"];
+
+function desenharPainel(){
+  const box = $("painel"); box.replaceChildren();
+  if(!itens.length){ box.append(h("p",{class:"vazio",text:"Nenhuma licitação aberta lida até agora. Volte depois da próxima atualização automática."})); return; }
+  const N = itens.length, rel = itens.filter(ehRel), pos = itens.filter(ehPoss), outras = N-rel.length-pos.length;
+  const nicho = est.pscope==="nicho", L = nicho ? itens.filter(noNicho) : itens, extra = {soNicho:nicho};
+  const legenda = (nome,n,cor,fn)=>h("button",{class:"lg",type:"button",onclick:fn}, h("span",{class:"sw",style:"background:"+cor}), nome+" ", h("b",{text:String(n)}));
+  const seg = (n,cor,nome)=> n>0 && h("i",{style:"flex:"+n+" 1 0;background:"+cor,title:nome+": "+n});
+
+  /* 1. resumo */
+  box.append(h("section",{class:"pn hero"},
+    h("div",{class:"t",text:"Licitações abertas no "+(DADOS.uf||"ES")}),
+    h("div",{class:"num",text:String(N)}),
+    h("div",{class:"seg",role:"img","aria-label":rel.length+" relevantes, "+pos.length+" possíveis e "+outras+" de outros assuntos"},
+      seg(rel.length,COR.az,"Relevantes"), seg(pos.length,COR.azc,"Possíveis"), seg(outras,COR.cz,"Outros assuntos")),
+    h("div",{class:"leg"},
+      legenda("Relevantes",rel.length,COR.az,()=>irPara("rel")),
+      legenda("Possíveis",pos.length,COR.azc,()=>irPara("todas","Possíveis (só um indício)",ehPoss)),
+      legenda("Outros assuntos",outras,COR.cz,()=>irPara("todas","Outros assuntos",i=>!noNicho(i))))));
+
+  /* 2. escolha do que mostrar nos números e gráficos abaixo */
+  const chipEsc = (t,v)=>h("button",{class:"chip",type:"button","aria-pressed":String(est.pscope===v),text:t,onclick:()=>{ est.pscope=v; desenhar(); }});
+  box.append(h("div",{class:"escopo"}, h("span",{text:"Os números abaixo mostram:"}), chipEsc("Tudo ("+N+")","tudo"), chipEsc("Só o meu nicho ("+(rel.length+pos.length)+")","nicho")));
+
+  /* 3. indicadores */
+  const nSete = L.filter(i=>{ const d=prazo(i).dias; return d>=0 && d<=7; }).length;
+  const nNovas = L.filter(ehNova).length, nPort = L.filter(i=>i.fonte).length;
+  const vals = L.map(valOk).filter(v=>v>0), soma = vals.reduce((a,b)=>a+b,0), ignor = L.filter(i=>i.valor>=1e10).length;
+  box.append(h("div",{class:"tiles"},
+    tile("Encerram em 7 dias", String(nSete), nSete?"toque para ver":"nenhuma no momento", nSete?()=>irPara("todas",null,null,Object.assign({prazo7:true},extra)):null),
+    tile("Novas", String(nNovas), "vistas nas últimas 36 h", nNovas?()=>irPara("todas",null,null,Object.assign({novas:true},extra)):null),
+    tile("Valor estimado somado", vals.length?moedaCurta(soma):"—", vals.length+" de "+L.length+" informam valor"+(ignor?" (ignorei "+ignor+" com valor acima de R$ 10 bi)":""), null),
+    tile("De outros portais", String(nPort), "SEST SENAT, FINDES, SENAC, PCP", nPort?()=>irPara("todas",null,null,Object.assign({extras:true},extra)):null)));
+
+  const grade = h("div",{class:"pgrade"}); box.append(grade);
+
+  /* 4. relevantes que encerram primeiro */
+  const urg = rel.filter(i=>prazo(i).dias>=0).sort((a,b)=>(a._f?+a._f:9e15)-(b._f?+b._f:9e15)).slice(0,5);
+  if(urg.length) grade.append(painelCard("Relevantes que encerram primeiro","As 5 do seu nicho com o prazo mais perto.",
+    h("div",null, urg.map(linhaDestaque), h("button",{class:"btn",type:"button",text:"Ver as "+rel.length+" relevantes",onclick:()=>irPara("rel")})), true));
+
+  /* 5. por ramo */
+  const ramos = (DADOS.ramos||[]).map(r=>{
+    const a = itens.filter(i=>(i.ramos||[]).indexOf(r)>=0).length, b = itens.filter(i=>ehPoss(i) && i.possivel.indexOf(r)>=0).length;
+    return {nome:r, n:a, nota:b?"mais "+b+(b===1?" possível":" possíveis"):"", ir:()=>irPara("rel",null,null,{ramos:new Set([r])})};
+  });
+  if(ramos.length) grade.append(painelCard("Por ramo","Licitações relevantes em cada ramo. Uma licitação pode entrar em mais de um.", barras(ramos)));
+
+  /* 6. quando encerram */
+  const cont = {}; L.forEach(i=>{ const k=faixaDePrazo(i); cont[k]=(cont[k]||0)+1; });
+  const colsPrazo = FAIXAS_PRAZO.filter(f=>f[0]!=="enc" || cont.enc).map(f=>({nome:f[3], n:cont[f[0]]||0, cor:f[2], rot:"Prazo: "+f[1], fn:i=>faixaDePrazo(i)===f[0]}));
+  grade.append(painelCard("Quando encerram","Vermelho: até 2 dias. Laranja: até 7 dias. Verde: mais de 7 dias.", colunas(colsPrazo, extra)));
+
+  /* 7. por município */
+  grade.append(painelCard("Por município","Os 10 com mais licitações abertas.", barras(agrupar(L,i=>munDe(i)||"Sem município informado",10,"Outros municípios"),"Município",extra)));
+
+  /* 8. por portal e estado da leitura */
+  const stat = DADOS.fontes_status || {}, contF = {}; itens.forEach(i=>{ const k=i.fonte||"PNCP"; contF[k]=(contF[k]||0)+1; });
+  const nomesF = ["PNCP"].concat(Object.keys(stat).filter(k=>k!=="PNCP"), Object.keys(contF).filter(k=>k!=="PNCP" && !(k in stat)));
+  const linhasF = nomesF.map(k=>{ const st = stat[k], n = contF[k]||0;
+    const falhou = st && st.ok===false;
+    return {nome:(falhou?"⚠ ":"")+k, n:n, rot:k, fn:i=>(i.fonte||"PNCP")===k,
+      nota: falhou ? "Não consegui ler na última vez"+(st.aviso?": "+st.aviso:"") : (st && st.em ? "Lido "+haQuanto(st.em) : "")}; });
+  grade.append(painelCard("Por portal","De onde vêm as licitações abertas e se a última leitura funcionou.", barras(linhasF,"Portal",null)));
+
+  /* 9. por modalidade */
+  grade.append(painelCard("Por modalidade","Como a compra é feita.", barras(agrupar(L,i=>i.mod||"Não informada",6,"Outras modalidades"),"Modalidade",extra)));
+
+  /* 10. por esfera */
+  grade.append(painelCard("Por esfera","Quem está comprando.", barras(agrupar(L,i=>ESFERA[i.esfera]||"Não informada",6,"Outras"),"Esfera",extra)));
+
+  /* 11. por faixa de valor */
+  const faixas = NOMES_VALOR.map((nome,k)=>({nome:nome, n:L.filter(i=>faixaDeValor(i)===k).length, rot:nome, fn:i=>faixaDeValor(i)===k}));
+  grade.append(painelCard("Por faixa de valor","Valor estimado pelo órgão (muitas licitações não informam).", barras(faixas,"Valor",extra)));
+
+  box.append(h("p",{class:"rodape",text:"Os números contam as licitações que o app leu e que ainda estão com propostas abertas. Toque em qualquer barra ou número para ver a lista correspondente."}));
 }
 
 /* ---------- cabeçalho / rodapé ---------- */
